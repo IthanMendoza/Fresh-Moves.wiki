@@ -13,5 +13,6 @@ This GitHub page has been made to teach how to add animated eyes to the 'Express
 5. That's it, your eyes will be animated.
 
 The modification process of the third step for 2x1 eyes is shown here. 
+
 https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/3625d4d9-3d91-4993-9700-08cdb0476c5c
 
