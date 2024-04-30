@@ -1,2 +1,0 @@
-![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/c2f432ab-21a6-471c-b570-a8bc6f050b4b)
-![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/6944666a-beaa-410c-ba3c-51ee15c8f13d)
