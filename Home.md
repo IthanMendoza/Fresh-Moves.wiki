@@ -1,4 +1,4 @@
-## **About Fresh Moves**
+# **About Fresh Moves**
 
 This resource pack seeks to give the player entity enhanced animations based on the [Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations) resource pack made by FreshLX.
 
