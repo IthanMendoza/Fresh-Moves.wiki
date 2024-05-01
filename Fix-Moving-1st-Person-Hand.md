@@ -1,6 +1,6 @@
 The current version of Fresh Moves doesn't have this fix built in (May come in a future) for the time being you must follow these steps to get rid of those.
 
-1. UPDATE Entity Model Features (EMF) and Entity Texture Features (ETF) to the LATEST UPDATE
+1. **UPDATE Entity Model Features (EMF) and Entity Texture Features (ETF) to the LATEST UPDATE**
 2. Enter the ETF configuration menu in the resource pack menu in Minecraft (Click on the creeper face)
 3. Click through these options: Model → Player settings.
 4. Now set the "Prevent first person hand animations" to "ON" by clicking it.
