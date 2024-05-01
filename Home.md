@@ -16,7 +16,7 @@ If you have [Black Eyes](https://github.com/IthanMendoza/Fresh-Moves/wiki/Fix-Bl
 1. Get the skin you want to use. You can download it from your Minecraft Account, Name MC, any skin that you want.
 2. Get any .png editor (must support image transparency) like Photoshop, GIMP, Windows 11 Paint, Blockbench (← We recomend using this one, it's free) 
 3. Put the skin there and add extra pixels to your skin according to your eye type and size (The guide for all eyes are there →) NOTE: Leave your face in the skin untouched, don't delete any facial features so people without the resource pack won't notice the difference.
-4. Once you are done editing your skin.png, save it and that modified skin.png upload it to your minecraft account or in the Skin changer in the Minecraft launcher. There's a very specific exception to this rule.
+4. Once you are done editing your skin.png, save it and that modified skin.png upload it to your minecraft account or in the Skin changer in the Minecraft launcher.
 5. That's it, your eyes will be animated.
 
 The modification process of the third step for 2x1 eyes is shown here. 
