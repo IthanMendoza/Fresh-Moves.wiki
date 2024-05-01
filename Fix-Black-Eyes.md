@@ -8,7 +8,7 @@ To fix the black eyes issue you must follow these steps:
 6. Click in the "Back" button until you quit the ETF configuration menu (The resource pack will reload, red Mojang Screen loading screen)
 7. If the black eyes don't disappear. Restart the game.
 
-This whole process is shown here. Be aware that by the start of the video **I already have both EMF and ETF updated to latest version** and I don't longer have the AlphaSkins mod or the CustomSkinLoader mod (first and second step)
+This whole process is shown here. Be aware that by the start of the video **I already have both EMF and ETF updated to LATEST version** and I don't longer have the AlphaSkins mod or the CustomSkinLoader mod (first and second step)
 
 https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/da7b0d30-3b6e-4685-a171-df984af19ab5
 
