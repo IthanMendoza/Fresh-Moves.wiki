@@ -1,8 +1,15 @@
-**# About Fresh Moves**
+## **About Fresh Moves**
 
 This resource pack seeks to give the player entity enhanced animations based on the [Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations) resource pack made by FreshLX.
 
-This GitHub page has been made to teach how to add animated eyes to the 'Expressive' version of this resource pack. To sum up it's all about adding extra pixels to your current Minecraft skin to do that.
+This GitHub page has been made to teach how to add animated eyes to the 'Expressive' version of this resource pack and the 'Just Expressions' resource pack. To sum up it's all about adding extra pixels to your current Minecraft skin to do that.
+
+# Fixes
+
+If you have [Black Eyes](https://github.com/IthanMendoza/Fresh-Moves/wiki/Fix-Black-Eyes) or want to [Disable first person hand movement](https://www.curseforge.com/minecraft/texture-packs/fresh-animations) click in these guides here:
+
+- https://github.com/IthanMendoza/Fresh-Moves/wiki/Fix-Black-Eyes
+- https://github.com/IthanMendoza/Fresh-Moves/wiki/Fix-Moving-1st-Person-Hand
 
 **# To get animated eyes follow these steps:**
 
