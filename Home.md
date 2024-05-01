@@ -11,7 +11,7 @@ If you have [Black Eyes](https://github.com/IthanMendoza/Fresh-Moves/wiki/Fix-Bl
 - https://github.com/IthanMendoza/Fresh-Moves/wiki/Fix-Black-Eyes
 - https://github.com/IthanMendoza/Fresh-Moves/wiki/Fix-Moving-1st-Person-Hand
 
-**# To get animated eyes follow these steps:**
+# **To get animated eyes follow these steps:**
 
 1. Get the skin you want to use. You can download it from your Minecraft Account, Name MC, any skin that you want.
 2. Get any .png editor (must support image transparency) like Photoshop, GIMP, Windows 11 Paint, Blockbench (← We recomend using this one, it's free) 
