@@ -1,6 +1,6 @@
 These are eyebrows that will show over the 2nd layer of the head model (Hat part). These are meant to be used if your skin mostly hides your eyebrows in the first layer. 
 
-If you have eyebrows on your skin **(cyan)** don't delete those and instead fill the eyebrow hiders **(pink)**
+If you have eyebrows on your skin, **(cyan)** don't delete those and instead fill the eyebrow hiders **(pink)**
 
 Bottom 2nd Layer Eyebrows (With bottom 2x1 Eyes)
 
