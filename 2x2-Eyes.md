@@ -1,3 +1,5 @@
+The **green** and **yellow** parts are eyelids and prevent eye duplication, so you don't have to delete your eyes from your face.
+
 Bottom 2x2 eyes
 ![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/106f6283-dc0d-467a-aaf0-40724dca6283)
 
