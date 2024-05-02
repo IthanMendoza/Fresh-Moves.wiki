@@ -1,4 +1,4 @@
-These are eyebrows and must be combined with other eye types. The neon pink pixels are eyebrow hiders. This means they will cover the actual eyebrows of your skin (cyan) so you don't have to delete them and prevent eyebrow duplication.
+These are eyebrows and must be combined with other eye types. The **pink** pixels are eyebrow hiders. This means they will cover the actual eyebrows of your skin **(cyan)** so you don't have to delete them and prevent eyebrow duplication.
 
 Bottom Eyebrows (With Bottom 2x1 Eyes)
 ![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/ba935498-195b-4af7-a7c8-bb05f0d0d5a9)
