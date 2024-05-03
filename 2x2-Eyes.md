@@ -4,7 +4,7 @@ Bottom 2x2 eyes
 ![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/ed99504f-9133-4a20-957b-d2706f4bd97a)
 
 Lower Mid 2x2 eyes
-![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/c1a837ca-4466-4537-961f-f5337bd9e4c0)
+![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/946959a9-3ee2-41bb-8b11-a9ce085e8af2)
 
 Upper Mid 2x2 eyes
 ![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/91d72a06-fe2b-4dd3-8b45-f70ffda96c93)
