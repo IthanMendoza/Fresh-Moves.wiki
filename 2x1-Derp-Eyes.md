@@ -1,15 +1,15 @@
 Similar to the normal 2x1 Eyes but the pupils must be added in these positions.
 
-The **green** and **yellow** parts are eyelids and prevent eye duplication, so you don't have to delete your eyes from your face.
+The pixels right above the eye whites are the eyelids. These also prevent eye duplication so you must put them.
 
 Bottom 2x1 Derp Eyes
-![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/1c90dde9-9c0a-4241-93be-3bdf63e0ad25)
+![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/ef6aa461-83ca-4eb6-b093-d03c29661289)
 
 Lower Mid 2x1 Derp Eyes
-![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/097206a3-55aa-4272-a603-da8ce9750d9d)
+![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/446ba750-bdfb-4c8e-a9e7-65a324159b0d)
 
 Upper Mid 2x1 Derp Eyes
-![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/aeca06fa-8152-4a55-a7f8-a1ec3163cfef)
+![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/e3a052cc-52b2-45bd-98bf-7cc050ebab59)
 
 Top 2x1 Derp Eyes
-![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/dc735bec-e983-4243-9a4f-8cce43f685d8)
+![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/b7d3f637-401c-444d-8996-dcbb5aeac9f4)
