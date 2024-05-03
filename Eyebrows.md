@@ -1,7 +1,7 @@
 These are eyebrows and must be combined with other eye types. The **pink** pixels are eyebrow hiders. This means they will cover the actual eyebrows of your skin **(cyan)** so you don't have to delete them and prevent eyebrow duplication.
 
 Bottom Eyebrows (With Bottom 2x1 Eyes)
-![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/ba935498-195b-4af7-a7c8-bb05f0d0d5a9)
+![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/9037f6a6-cfd9-4b81-b9bb-10612af6f7d1)
 
 Lower Mid Eyebrows (With Bottom 2x2 Eyes)
 ![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/1d8606ab-b7ed-4da7-813c-97533f400196)
