@@ -4,7 +4,7 @@ Bottom Eyebrows (With Bottom 2x1 Eyes)
 ![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/9037f6a6-cfd9-4b81-b9bb-10612af6f7d1)
 
 Lower Mid Eyebrows (With Bottom 2x2 Eyes)
-![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/63bca38d-485e-411c-96ca-0e951ebd2d23)
+![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/c33af994-7353-4fb1-8d7b-89ff6c965638)
 
 Upper Mid Eyebrows (With Upper Mid 2x3 Eyes)
 ![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/c8eed1bd-ca9b-4a5f-8fc4-a8c1360757d8)
