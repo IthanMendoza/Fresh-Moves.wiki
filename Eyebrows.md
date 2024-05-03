@@ -10,4 +10,4 @@ Upper Mid Eyebrows (With Upper Mid 2x3 Eyes)
 ![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/c8eed1bd-ca9b-4a5f-8fc4-a8c1360757d8)
 
 Top Eyebrows (With Top 2x1 Derp Eyes)
-![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/a6f826f1-0a5d-477c-9aef-e86bef958400)
+![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/c35b7342-f2cf-4e78-afca-bf62c36354a3)
