@@ -1,7 +1,5 @@
 Now you can be one of them :v (Nose not included... yet)
 
-The **pink** pixels so the eyebrow of your actual face **(cyan)** doesn't duplicate.
-
 You have to combine this eyebrow with other eyes, for example:
 
 Villager Eyebrow (With Upper Mid 2x1 Eyes)
