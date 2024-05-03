@@ -1,7 +1,7 @@
-The **green** and **yellow** parts are eyelids and prevent eye duplication, so you don't have to delete your eyes from your face.
+The pixels right above the eyes are the eyelids. These also prevent eye duplication so you must put them.
 
 Bottom 3x1 Enderman Eyes
-![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/1b90f2b0-58e8-4426-920e-7d9aa7fecedb)
+![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/37ccfab0-4613-4092-88c1-ba49a8e13ebc)
 
 Top 3x1 Enderman Eyes
-![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/c67d99b7-9a59-4a8c-bb68-0e5b4039acff)
+![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/056293d2-8fd6-434c-b7c1-a4955e22dcf2)
