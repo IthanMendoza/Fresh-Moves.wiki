@@ -4,10 +4,11 @@ Bottom 2x1 eyes
 ![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/fbdfc803-0bd7-43c5-a4fe-8dc9dd516da5)
 
 Lower Mid 2x1 eyes
-![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/2ae4371c-3a8b-4032-a559-7a4cd61f1073)
+![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/34cfcea0-923c-4823-b4cf-444c45f0cb61)
 
 Upper Mid 2x1 eyes
-![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/00527ecc-c2a5-4df0-9ade-5b514c14067d)
+![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/8871d746-b3a4-41e9-b511-a5dcad9fdf05)
 
 Top 2x1 eyes
-![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/e4bd227a-57a9-442e-86a8-178134442728)
+![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/2e49e764-d949-4c80-be66-1cc1a88923ab)
+
