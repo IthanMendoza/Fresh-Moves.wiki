@@ -1,4 +1,4 @@
-The **green** and **yellow** parts are eyelids and prevent eye duplication, so you don't have to delete your eyes from your face.
+The pixels right above the eyes are the eyelids. These also prevent eye duplication so you must put them.
 
 Bottom 2x2 eyes
 ![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/ed99504f-9133-4a20-957b-d2706f4bd97a)
