@@ -6,7 +6,7 @@ Bottom 2nd Layer Eyebrows (With bottom 2x1 Eyes)
 
 Lower Mid 2nd Layer Eyebrows (With bottom 2x2 Eyes)
 
-![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/d0a3a5cc-71b0-41f5-8c3e-a67e1eb3cace)
+![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/53a45b1b-e33f-49e5-b4bd-3281028f05af)
 
 Upper Mid 2nd Layer Eyebrows (With 3x2 Eyes) Laynce Edit
 
