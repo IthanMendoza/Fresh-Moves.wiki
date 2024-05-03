@@ -8,7 +8,7 @@ Lower Mid 2nd Layer Eyebrows (With bottom 2x2 Eyes)
 
 ![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/d0a3a5cc-71b0-41f5-8c3e-a67e1eb3cace)
 
-Upper Mid 2nd Layer Eyebrows (With 3x2 Eyes) Lyance Edit
+Upper Mid 2nd Layer Eyebrows (With 3x2 Eyes) Laynce Edit
 
 ![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/50771870-3f2e-4d46-9865-14ea038db654)
 
