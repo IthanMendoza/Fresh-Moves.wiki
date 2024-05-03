@@ -10,4 +10,4 @@ Upper Mid 2x2 eyes
 ![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/2aa0de90-83d8-426a-8659-532da70e5aac)
 
 Top 2x2 eyes
-![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/db49d0a1-5d45-49f0-b225-48bbe015a368)
+![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/992e4c6d-394a-4e21-97c9-646372ec6c79)
