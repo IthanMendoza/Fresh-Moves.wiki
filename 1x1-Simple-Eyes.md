@@ -1,13 +1,13 @@
 Just like piglins in Fresh Animations these eyes don't have a pupil (Darker color) that will move. They'll just get a smooth blinking animation (Eyelids are the brighter color).
 
 Bottom Exterior 1x1 Eyelids
-![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/18f5f6a8-4838-4be0-afa6-68fae10b6713)
+![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/68597ecd-f8c4-4050-91dc-a4d136d70374)
 
 Top Exterior 1x1 Eyelids
-![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/e3a4323d-fb79-4460-97cb-d027361c51b5)
+![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/8c2d27af-05fc-461b-87a9-525e0ed8acab)
 
 Bottom Interior 1x1 Eyelids
-![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/1e41309e-ad55-47d0-ab6d-35d94e14418f)
+![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/f9ef0373-827f-4bd5-9828-7031fc7cb131)
 
 Top Interior 1x1 Eyelids
-![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/927a463d-b1b5-4985-83e3-c2850212aed4)
+![image](https://github.com/IthanMendoza/Fresh-Moves/assets/127630637/d0ad3535-9f83-4b6b-bcf9-86eb09267731)
